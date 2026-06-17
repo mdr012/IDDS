@@ -1,0 +1,14 @@
+streamlit
+joblib
+tensorflow
+lime
+requests
+Pillow
+pytesseract
+python-dotenv
+matplotlib
+numpy
+scikit-learn
+pandas
+nltk
+openpyxl
